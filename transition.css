@@ -1,0 +1,81 @@
+/* ============================================================
+ *  PAGE TRANSITION
+ *  Black panel with the same blue stripes used on the sections
+ *  (#003779 / #3F99D5 / #bde5ff / white) and the destination
+ *  name written like the hero titles.
+ * ============================================================ */
+
+#page-transition{
+    position: fixed;
+    inset: 0;
+    z-index: 999998;
+
+    pointer-events: all;
+    overflow: hidden;
+}
+
+#page-transition.pt-hidden{
+    pointer-events: none;
+    visibility: hidden;
+}
+
+#page-transition .pt-panel{
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: end;
+
+    padding: 20px;
+
+    background-color: black;
+
+    will-change: transform;
+}
+
+/* stripes on the edge that is moving */
+#page-transition .pt-panel.pt-edge-top{
+    box-shadow: 0px -2.5px 0px #003779, 0px -5px 0px #3F99D5, 0px -7.5px 0px #bde5ff, 0px -10px 0px white;
+}
+
+#page-transition .pt-panel.pt-edge-bottom{
+    box-shadow: 0px 2.5px 0px #003779, 0px 5px 0px #3F99D5, 0px 7.5px 0px #bde5ff, 0px 10px 0px white;
+}
+
+#page-transition .pt-text{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#page-transition .pt-sub{
+    color: #929292;
+    font-family: "Source Code Pro", monospace;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+#page-transition .pt-label{
+    color: white;
+    font-family: "Source Code Pro", monospace;
+    font-size: 5vw;
+    font-weight: 500;
+    line-height: 110%;
+}
+
+#page-transition .pt-sub span,
+#page-transition .pt-label span{
+    position: relative;
+    display: inline-block;
+    white-space: pre;
+}
+
+@media (max-width: 768px){
+    #page-transition .pt-label{
+        font-size: 10vw;
+    }
+
+    #page-transition .pt-sub{
+        font-size: 11pt;
+    }
+}

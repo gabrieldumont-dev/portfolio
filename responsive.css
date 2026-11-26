@@ -1,0 +1,471 @@
+/* ============================================================
+ *  RESPONSIVE
+ *  Loaded after styles.css and project.css on both pages.
+ *  - up to 1024px : tablet (smaller texts and spacing)
+ *  - up to 768px  : mobile (stacked layout)
+ *  - up to 420px  : small phones
+ * ============================================================ */
+
+/* touch screens don't have a mouse, so no custom cursor */
+@media (hover: none), (pointer: coarse){
+    #cursor{
+        display: none !important;
+    }
+}
+
+/* ============================================================
+ *  TABLET
+ * ============================================================ */
+@media (max-width: 1024px){
+
+    /* ---------- nav ---------- */
+    nav{
+        gap: 20px;
+
+        div{
+            gap: 20px;
+        }
+    }
+
+    /* ---------- about ---------- */
+    #section-about{
+        .body .column{
+            h2{
+                font-size: 20pt;
+            }
+
+            a, p{
+                font-size: 15pt;
+            }
+        }
+    }
+
+    /* ---------- projects ---------- */
+    #section-projects{
+        .projects .project{
+            width: calc(90% - 40px);
+
+            h2{
+                padding: 30px;
+                font-size: 24pt;
+            }
+
+            p{
+                padding: 30px;
+                max-width: 40%;
+                font-size: 13pt;
+            }
+        }
+    }
+
+    /* ---------- project page ---------- */
+    #section-hero p{
+        font-size: 16pt;
+    }
+
+    #section-project{
+        .info{
+            > div{
+                p{
+                    font-size: 15pt;
+                }
+            }
+        }
+
+        .descript > div{
+            h1{
+                font-size: 20pt;
+            }
+
+            a, p{
+                font-size: 15pt;
+            }
+
+            .list p{
+                font-size: 14pt;
+            }
+        }
+
+        .imgs{
+            .celular div,
+            .content-img div{
+                padding: 15px;
+            }
+        }
+    }
+
+    #section-next{
+        .content div{
+            h2{
+                font-size: 28pt;
+            }
+
+            p{
+                font-size: 13pt;
+            }
+        }
+    }
+}
+
+/* ============================================================
+ *  MOBILE
+ * ============================================================ */
+@media (max-width: 768px){
+
+    /* ---------- nav ---------- */
+    nav{
+        padding: 15px;
+        gap: 12px;
+
+        div{
+            gap: 12px;
+        }
+
+        a, p{
+            font-size: 10pt;
+            white-space: nowrap;
+        }
+
+        button{
+            padding: 8px 14px;
+            font-size: 10pt;
+            flex-shrink: 0;
+        }
+
+        /* the empty div on the left of the index nav */
+        > div:empty{
+            display: none;
+        }
+    }
+
+    /* ---------- hero ---------- */
+    #section-hero{
+        padding: 15px;
+        min-height: 100svh;
+        height: auto;
+
+        h1{
+            font-size: 9vw;
+        }
+    }
+
+    /* ---------- about ---------- */
+    #section-about{
+        gap: 30px;
+        padding: 120px 15px 200px;
+
+        .title{
+            padding: 0px;
+
+            h1{
+                font-size: 10vw;
+                text-align: start;
+            }
+        }
+
+        .body{
+            flex-direction: column;
+            gap: 15px;
+
+            .column-2{
+                transform: none;
+            }
+
+            .column{
+                gap: 15px;
+
+                div{
+                    gap: 20px;
+                    padding: 20px;
+                    width: 100%;
+                }
+
+                .imgs{
+                    gap: 15px;
+
+                    div{
+                        padding: 0px;
+                    }
+                }
+
+                h2{
+                    padding-bottom: 0px;
+                    font-size: 16pt;
+                }
+
+                a, p{
+                    font-size: 12pt;
+                }
+            }
+        }
+    }
+
+    /* ---------- projects ---------- */
+    #section-projects{
+        padding: 120px 15px;
+
+        h1{
+            font-size: 10vw;
+        }
+
+        > p{
+            margin-bottom: 100px;
+            font-size: 13pt;
+        }
+
+        .projects{
+            gap: 110px;
+            width: 100%;
+
+            .project{
+                width: calc(100% - 20px);
+
+                h2{
+                    top: -35px;
+                    left: -10px;
+
+                    padding: 15px;
+                    font-size: 15pt;
+                }
+
+                p{
+                    bottom: -45px;
+                    right: -10px;
+
+                    padding: 15px;
+                    max-width: 75%;
+                    font-size: 10pt;
+                }
+            }
+        }
+    }
+
+    /* ---------- contact ---------- */
+    #section-contact{
+        min-height: 100svh;
+        height: auto;
+        padding: 120px 15px 80px;
+
+        h1{
+            font-size: 11vw;
+        }
+
+        > p{
+            margin-bottom: 50px;
+            font-size: 13pt;
+        }
+
+        .contacts{
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+
+            div{
+                gap: 12px;
+                padding: 15px;
+
+                h2{
+                    font-size: 15pt;
+                }
+
+                p{
+                    font-size: 12pt;
+                }
+            }
+        }
+
+        > span{
+            padding: 15px;
+            font-size: 9pt;
+        }
+    }
+
+    /* ============================================================
+     *  PROJECT PAGE
+     * ============================================================ */
+
+    /* only "← All projects" and EN / PT fit in the nav */
+    nav:has(> a) > div > p{
+        display: none;
+    }
+
+    #section-hero{
+        gap: 8px;
+
+        div h2{
+            font-size: 10pt;
+        }
+
+        p{
+            font-size: 12pt;
+        }
+    }
+
+    /* the hero of the project page uses the title in a bigger size */
+    #section-hero:has(#project-title) h1{
+        font-size: 13vw;
+        line-height: 100%;
+    }
+
+    #section-project{
+        padding: 120px 15px 250px;
+        gap: 15px;
+
+        .about{
+            flex-direction: column;
+            gap: 15px;
+            width: 100%;
+        }
+
+        .info{
+            position: relative;
+            top: 0px !important;
+
+            gap: 20px;
+            padding: 20px;
+            width: 100%;
+
+            > div{
+                h2{
+                    font-size: 10pt;
+                }
+
+                p{
+                    font-size: 13pt;
+                }
+
+                div span{
+                    padding: 5px 8px;
+                    font-size: 9pt;
+                }
+            }
+        }
+
+        .descript{
+            gap: 15px;
+            width: 100%;
+
+            > div{
+                gap: 20px;
+                padding: 20px;
+
+                h1{
+                    padding-bottom: 0px;
+                    font-size: 16pt;
+                }
+
+                a, p{
+                    font-size: 12pt;
+                }
+
+                .content-btns{
+                    flex-wrap: wrap;
+                    gap: 10px;
+
+                    a{
+                        padding: 8px 22px;
+                        font-size: 10pt;
+                    }
+                }
+
+                .list{
+                    div{
+                        gap: 15px;
+                        padding: 14px 0px;
+                    }
+
+                    span{
+                        font-size: 10pt;
+                    }
+
+                    p{
+                        font-size: 12pt;
+                    }
+                }
+            }
+        }
+
+        .imgs{
+            width: 100%;
+
+            /* the phone doesn't fit beside the screens */
+            .celular{
+                display: none;
+            }
+
+            .content-img{
+                gap: 15px;
+
+                div{
+                    padding: 8px;
+                }
+            }
+        }
+    }
+
+    #section-next{
+        /* min-height: auto; */
+        padding-top: 120px;
+
+        h1{
+            padding: 0px 15px;
+            font-size: 18pt;
+        }
+
+        .content{
+            flex-direction: column-reverse;
+
+            div{
+                gap: 12px;
+                padding: 15px;
+                width: 100%;
+
+                h2{
+                    font-size: 20pt;
+                }
+
+                p{
+                    font-size: 11pt;
+                }
+            }
+
+            img{
+                width: 100%;
+            }
+        }
+    }
+}
+
+/* ============================================================
+ *  SMALL PHONES
+ * ============================================================ */
+@media (max-width: 420px){
+    nav{
+        padding: 12px;
+        gap: 10px;
+
+        div{
+            gap: 10px;
+        }
+
+        a, p{
+            font-size: 9pt;
+        }
+
+        button{
+            padding: 7px 10px;
+            font-size: 9pt;
+        }
+    }
+
+    #section-projects .projects .project{
+        h2{
+            font-size: 13pt;
+        }
+
+        p{
+            max-width: 85%;
+            font-size: 9pt;
+        }
+    }
+}
