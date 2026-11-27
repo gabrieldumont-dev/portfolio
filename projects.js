@@ -159,10 +159,10 @@ const projectsJSON = [
             "Angular", "Node.js", "TypeScript", "MongoDB"
         ],
         integrations: [],
-        url: "",
+        url: "https://figurinhasdohexa.vercel.app",
         github: "",
         caminho: "assets/imgs/projects/Copa do Mundo/",
-        total: 1
+        total: 6
     },
     {
         title: "Mario Figurinhas",
@@ -196,7 +196,7 @@ const projectsJSON = [
         integrations: [
             "Gateway Mercado Pago"
         ],
-        url: "",
+        url: "https://mariofigurinhas.vercel.app",
         github: "",
         caminho: "assets/imgs/projects/Mario Figurinhas/",
         total: 6
@@ -234,7 +234,7 @@ const projectsJSON = [
         url: "",
         github: "",
         caminho: "assets/imgs/projects/Baterias Jaragua/",
-        total: 2
+        total: 1
     },
     {
         title: "Willian Aeronáutica",

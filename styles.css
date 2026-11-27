@@ -471,17 +471,69 @@ nav{
                 font-weight: 600;
             }
 
-            a, p{
+            p{
                 color: white;
                 font-family: "Google Sans", sans-serif;
                 font-size: 20pt;
                 font-weight: 200;
+            }
+
+            a{
+                position: relative;
+
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                outline: none;
+                border: none;
+
+                padding: 10px 30px;
+                width: fit-content;
+
+                color: transparent;
+                background-color: white;
+                font-family: "Google Sans", sans-serif;
+
+                cursor: pointer;
+
+                overflow: hidden;
+            }
+
+            a::after,
+            a::before{
+                content: attr(data-texto);
+
+                position: absolute;
+                /* top: 0px; */
+                /* left: 0px; */
+
+                color: black;
+                text-transform: uppercase;
+
+                transition: all 0.3s ease;
+            }
+
+            a::after{
+                transform: translateY(150%);
+            }
+
+            a:hover::after{
+                /* top: 0px; */
+                transform: translateY(0%);
+            }
+
+            a:hover::before{
+                /* top: -100%; */
+                transform: translateY(-150%);
             }
         }
     }
 }
 
 #section-projects{
+    position: relative;
+
     z-index: 8 !important;
     /* height: 100vh; */
     background-color: black;
@@ -655,9 +707,9 @@ nav{
 }
 
 #section-contact{
-    position: relative;
+    /* position: relative; */
 
-    z-index: -1 !important;
+    z-index: 7 !important;
     height: 100vh;
     /* background: linear-gradient(0deg, blue 0%, red 100%); */
 

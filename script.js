@@ -388,10 +388,6 @@ function initIndex(){
         }
     })
 
-    function configTexts(){
-        titleHero.innerHTML = textToSpan(titleHero.innerHTML)
-    }
-
     function textToSpan(text){
         let newText = ""
         let ignore  = false
@@ -442,7 +438,6 @@ function initIndex(){
         if (section > 2){
             y += sectionProjects.clientHeight
         }
-
         return y
     }
 
@@ -454,9 +449,18 @@ function initIndex(){
     function scrollToHash(){
         const hash = decodeURIComponent(window.location.hash.replace("#", ""))
         if (!hash) return
-
         const sections = { home: 0, about: 1, projects: 2, contact: 3, contacts: 3 }
         let y = null
+        setTimeout(() => {
+            window.scrollTo({
+                top: sectionY(sections[hash]),
+                left: 0,
+                behavior: 'instant'
+            });
+        }, 100);
+
+        history.replaceState(null, "", window.location.pathname + window.location.search)
+        return
 
         if (hash in sections){
             y = sectionY(sections[hash])

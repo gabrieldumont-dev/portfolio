@@ -377,7 +377,7 @@ function initAnimations(){
         ease: true,
         scrollTrigger: {
             trigger: sectionHero,
-            start: `bottom+=${window.innerHeight * -0.5} top`,
+            start: `bottom+=${window.innerHeight * -0.7} top`,
             toggleActions: "play play play reverse",
         }
     }
@@ -407,7 +407,7 @@ function initAnimations(){
         ease: true,
         scrollTrigger: {
             trigger: sectionHero,
-            start: `bottom+=${(imgsProject.getBoundingClientRect().top - sectionProject.getBoundingClientRect().top) + (window.innerHeight * 0.3)} bottom`,
+            start: `bottom+=${(imgsProject.getBoundingClientRect().top - sectionProject.getBoundingClientRect().top) + (window.innerHeight * 0.2)} bottom`,
             toggleActions: "play play play reverse",
             markers: false
         }
