@@ -248,7 +248,7 @@ function initIndex(){
 
         const animationLoading = gsap.to(loading, {
             height: "100%",
-            duration: 7,
+            duration: 5,
             ease: "none",
             repeat: -1,
             paused: true,

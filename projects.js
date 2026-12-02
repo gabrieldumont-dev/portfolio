@@ -129,6 +129,41 @@ const projectsJSON = [
         total: 6
     },
     {
+        title: "Lojx",
+        description: "Landing page for a SaaS that organizes the customer service queue of retail stores.",
+        overview: "Lojx is a SaaS that puts retail sales teams in order of arrival: each salesperson registers their attendances with one click, and the store manager gets dashboards per salesperson and per store unit.<br><br>The landing page was designed to explain the product quickly and convert visitors into accounts, with a dark, glassy visual language, clear benefits, use cases and a strong call to action.",
+        highlights: [
+            "Hero with a clear value proposition, pricing and call to action",
+            "Feature cards: smart queue, dashboards, quick registration and peak hours",
+            "Use cases section showing who Lojx is made for",
+            "Modules explained: attendance app, performance dashboard and ERP integration",
+            "Dark, glassy interface with blur effects and scroll animations"
+        ],
+        type: "Landing Page",
+        role: "UI/UX Design & Front-End",
+        pt: {
+            description: "Landing page de um SaaS que organiza a fila de atendimento de lojas de varejo.",
+            overview: "O Lojx é um SaaS que coloca as equipes de vendas do varejo em ordem de chegada: cada vendedor registra seus atendimentos com um clique, e o gestor da loja acompanha dashboards por vendedor e por unidade.<br><br>A landing page foi pensada para explicar o produto rapidamente e converter visitantes em contas, com uma linguagem visual escura e translúcida, benefícios claros, casos de uso e uma chamada para ação forte.",
+            highlights: [
+                "Hero com proposta de valor clara, preço e chamada para ação",
+                "Cards de funcionalidades: fila inteligente, dashboards, registro rápido e horários de pico",
+                "Seção de casos de uso mostrando para quem o Lojx é feito",
+                "Módulos explicados: app de atendimento, dashboard de desempenho e integração com ERP",
+                "Interface escura e translúcida com efeitos de blur e animações no scroll"
+            ],
+            type: "Landing Page",
+            role: "UI/UX Design & Front-End"
+        },
+        stack: [
+            "HTML", "CSS", "JavaScript", "GSAP"
+        ],
+        integrations: [],
+        url: "",
+        github: "https://github.com/gabrieldumont-dev/lojx",
+        caminho: "assets/imgs/projects/Lojx/",
+        total: 5
+    },
+    {
         title: "Figurinhas do Hexa",
         cardTitle: "Figurinhas do Hexa",
         description: "A web app to track your 2026 World Cup sticker album and trade duplicates with other collectors using a unique code.",
@@ -270,41 +305,6 @@ const projectsJSON = [
         github: "",
         caminho: "assets/imgs/projects/Willian Aeronautica/",
         total: 2
-    },
-    {
-        title: "Lojx",
-        description: "Landing page for a SaaS that organizes the customer service queue of retail stores.",
-        overview: "Lojx is a SaaS that puts retail sales teams in order of arrival: each salesperson registers their attendances with one click, and the store manager gets dashboards per salesperson and per store unit.<br><br>The landing page was designed to explain the product quickly and convert visitors into accounts, with a dark, glassy visual language, clear benefits, use cases and a strong call to action.",
-        highlights: [
-            "Hero with a clear value proposition, pricing and call to action",
-            "Feature cards: smart queue, dashboards, quick registration and peak hours",
-            "Use cases section showing who Lojx is made for",
-            "Modules explained: attendance app, performance dashboard and ERP integration",
-            "Dark, glassy interface with blur effects and scroll animations"
-        ],
-        type: "Landing Page",
-        role: "UI/UX Design & Front-End",
-        pt: {
-            description: "Landing page de um SaaS que organiza a fila de atendimento de lojas de varejo.",
-            overview: "O Lojx é um SaaS que coloca as equipes de vendas do varejo em ordem de chegada: cada vendedor registra seus atendimentos com um clique, e o gestor da loja acompanha dashboards por vendedor e por unidade.<br><br>A landing page foi pensada para explicar o produto rapidamente e converter visitantes em contas, com uma linguagem visual escura e translúcida, benefícios claros, casos de uso e uma chamada para ação forte.",
-            highlights: [
-                "Hero com proposta de valor clara, preço e chamada para ação",
-                "Cards de funcionalidades: fila inteligente, dashboards, registro rápido e horários de pico",
-                "Seção de casos de uso mostrando para quem o Lojx é feito",
-                "Módulos explicados: app de atendimento, dashboard de desempenho e integração com ERP",
-                "Interface escura e translúcida com efeitos de blur e animações no scroll"
-            ],
-            type: "Landing Page",
-            role: "UI/UX Design & Front-End"
-        },
-        stack: [
-            "HTML", "CSS", "JavaScript", "GSAP"
-        ],
-        integrations: [],
-        url: "",
-        github: "https://github.com/gabrieldumont-dev/lojx",
-        caminho: "assets/imgs/projects/Lojx/",
-        total: 5
     },
     {
         title: "Task Manager",
